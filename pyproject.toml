@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeweb-ip-picker"
+version = "0.1.0"
+description = "CLI tool for selecting Timeweb floating IPs by prefixes or CIDR ranges"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  { name = "FiresPOW" }
+]
+dependencies = []
+
+[project.scripts]
+timeweb-ip-picker = "timeweb_ip_picker.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
